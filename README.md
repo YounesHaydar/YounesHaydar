@@ -4,7 +4,7 @@ Final-year IT student in Latakia, Syria, focused on **Software Engineering** and
 
 ## What I'm working on
 
-- 🔭 **[Disease Managment Planner]**: a mobile app for managing chronic conditions.
+- 🔭 **[CareLog]**: a mobile app for managing chronic conditions.
 Users log lab results, scans, and episodes (e.g. blood sugar spikes, crises) to build a personal medical history, and get reminders for pills and daily habits.
 Built with [Flutter / React Native / Kotlin / Java, + database or backend you use].
 - 📚 Learning: [Backl-end develoment with SQL and Python]
