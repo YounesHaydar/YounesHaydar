@@ -29,4 +29,4 @@ Built with TypeScript, [other tech].
 ## Get in touch
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/younes-haydar/)
-- 📧 [your.email@example.com]
+- 📧 [youneshaidar02@gmail.com]
