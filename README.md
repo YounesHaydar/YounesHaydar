@@ -13,20 +13,16 @@ Built with [Flutter / React Native / Kotlin / Java, + database or backend you us
 ## Featured projects
 
 **[FactoManaging](https://github.com/YounesHaydar/FactoManaging)**: an industrial dashboard management PWA.
-[One line on what it does for users, and one line on the tech or the hardest problem you solved.]
+Manages are data related to factories such as, workers, raw materials, production, machinery. Replaces old reliance on accounting applications by being tailored to your factory's needs.
 
-**[Agents_Technical_Solutions](https://github.com/YounesHaydar/Agents_Technical_Solutions)**: [one line on what it does].
-Built with TypeScript, [other tech].
 
-**[Project name](link)**: [one line on the problem, data, and result]. *(Add your best data project here.)*
 
 ## Skills
 
 - **Languages:** Python, JavaScript, TypeScript, SQL
-- **Data:** [pandas, NumPy, Matplotlib, scikit-learn, Jupyter, whatever you've really used]
-- **Tools:** Git, GitHub, [Docker, VS Code, etc.]
+- **Tools:** Git, GitHub, [Docker, VS Code,]
 
 ## Get in touch
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/younes-haydar/)
-- 📧 [youneshaidar02@gmail.com]
+- 📧 [Gmail](youneshaidar02@gmail.com)
